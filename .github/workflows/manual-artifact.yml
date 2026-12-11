@@ -29,4 +29,5 @@ jobs:
         with:
           name: voxy-artifacts
           path: versions/**/build/libs/*.jar
-          archive: false
+          archive: true
+        
